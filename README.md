@@ -38,8 +38,9 @@
 ### 📫 Connect With Me
 
 - GitHub: [@buddhima21](https://github.com/buddhima21)
-- LinkedIn: YOUR_LINKEDIN_URL
-- Email: YOUR_EMAIL
+- LinkedIn: [BuddhimaHewage](https://www.linkedin.com/in/buddhima-hewage-4aab3a380/)
+- Email: buddhimasandaru@gmail.com
+- portfolio: https://buddhima-hewage.vercel.app/
 
 ---
 
